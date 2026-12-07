@@ -1,0 +1,16 @@
+title: Smart Follow-up for Zoho CRM
+description: Documentation for the Smart Follow-up for Zoho CRM extension by Salesjam
+
+# Project Pages: https://YOUR_ORG.github.io/REPO_NAME/
+baseurl: "/smartfollowup-docs"
+url: "https://salesjam-crm-consulting.github.io"
+
+theme: null
+markdown: kramdown
+permalink: pretty
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
