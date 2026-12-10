@@ -4,7 +4,7 @@ The extension finds leads and deals with no next step and creates a task for the
 
 ## Connect
 
-1. Open **Settings** → Smart Follow-up.
+1. Open **Settings** → Smart Follow-up. The same widget is on the **Smart Follow-up for Zoho** web tab in the left CRM menu.
 2. Click **Sign in to Zoho** and approve access.
 3. The organization time zone appears under the title. The schedule and the task due date use that zone.
 
